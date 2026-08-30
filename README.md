@@ -1,3 +1,5 @@
+
+
 # vue-h5-shop #
 项目：主要使用前后端分离，vuejs前端，thinkAdmin(TP5+layUI)后台管理，API(Go/Laravel)接口.
 
@@ -11,6 +13,7 @@ api.beststudy.online
 back.beststudy.online
 
 //前端开发
+//Node >= 6.0.0, npm >= 3.0.0
 cd vueh5
 npm install 
 npm run dev
@@ -145,4 +148,3 @@ TCP/IP协议按照层次分为以下四层：应用层、传输层、网络层�
 4次挥手，用来保障通讯双方可以安全的回收TCP通信的系统资源。
 
 Http协议定义了很多与服务器交互的方法，最基本的是GET,POST,PUT,DELETE，对应着对这个资源的查，改，增，删4个操作。最常见的就是GET和POST了。GET一般用于获取/查询资源信息，而POST一般用于更新资源信息
-
